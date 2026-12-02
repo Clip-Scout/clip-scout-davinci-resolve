@@ -1,16 +1,17 @@
 {
-  "version": "3.1.2",
+  "version": "3.1.3",
   "released": "2026-12-03",
   "notes": [
-    "Fixed: the setup check now spots another app (such as Ollama) using Resolve's scripting port and can quit it with one click"
+    "New: Echo / Reverb Tail ends the music at the exact time you type (or the playhead), on the Timeline and track you choose",
+    "Fixed: Windows updates no longer stop with 'unable to close all applications' or 'Access is denied'"
   ],
   "page": "https://payhip.com/b/EpcLO",
   "mac": {
-    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.2/ClipScout-3.1.2-Mac.pkg",
-    "sha256": "50a5ef3b54f715f4913940195513616a36a83f2ce052260e378612570aba962b"
+    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.3/ClipScout-3.1.3-Mac.pkg",
+    "sha256": "8f5b580a9b841b82d46fe4e454993e8565981ace07eb1863a5ec4d468cdde867"
   },
   "windows": {
-    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.2/ClipScout-3.1.2-Windows.exe",
-    "sha256": "c841b49fcf6410868dd56c36ed2494aa655d78a57cceeb16a8156c4bdf0dd153"
+    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.3/ClipScout-3.1.3-Windows.exe",
+    "sha256": "f5b8348250569157a358f57b882ee3f966156e90ae555490afb158a56deee963"
   }
 }
