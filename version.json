@@ -1,20 +1,18 @@
 {
-  "version": "3.1.0",
+  "version": "3.1.1",
   "released": "2026-12-02",
   "notes": [
-    "New: AI Rough Cut in Highlights — the whole day in story order, cut on the beat, built as a Resolve Timeline",
-    "New: optional Director Chat (local AI) and YouTube style reference",
-    "New: choose where Clip Scout keeps its data; first-run setup guide",
-    "New: redesigned interface; Show / Copy your licence key",
-    "Fixed: safer local engine, Cancel buttons, removing several clips from the Media Pool"
+    "New: redesigned interface in the Clip Scout colours, calmer and easier to read",
+    "New: clearer buttons, labels and keyboard focus; your Workshop, Frost and Graphite themes are kept",
+    "Fixed: small wording fixes throughout"
   ],
   "page": "https://payhip.com/b/EpcLO",
   "mac": {
-    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.0/ClipScout-3.1.0-Mac.pkg",
-    "sha256": "c4dd2ba4b24173074f55468da5c1651548d9cad2809a786e8ad10aad32d88169"
+    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.1/ClipScout-3.1.1-Mac.pkg",
+    "sha256": "c8eca0ef48fb5d7ba48da863587183edca1096d75957997b74a015182045082f"
   },
   "windows": {
-    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.0/ClipScout-3.1.0-Windows.exe",
-    "sha256": "44fd04cfdbf6e993b6190d60980e886b06acc4b883e022c4680d5e99aa42fcbe"
+    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.1/ClipScout-3.1.1-Windows.exe",
+    "sha256": "48923bfa17c86b67dfc167a23844241735b747c3f11e7969430a0d421e5d7dba"
   }
 }
