@@ -1,18 +1,16 @@
 {
-  "version": "3.1.1",
-  "released": "2026-12-02",
+  "version": "3.1.2",
+  "released": "2026-12-03",
   "notes": [
-    "New: redesigned interface in the Clip Scout colours, calmer and easier to read",
-    "New: clearer buttons, labels and keyboard focus; your Workshop, Frost and Graphite themes are kept",
-    "Fixed: small wording fixes throughout"
+    "Fixed: the setup check now spots another app (such as Ollama) using Resolve's scripting port and can quit it with one click"
   ],
   "page": "https://payhip.com/b/EpcLO",
   "mac": {
-    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.1/ClipScout-3.1.1-Mac.pkg",
-    "sha256": "c8eca0ef48fb5d7ba48da863587183edca1096d75957997b74a015182045082f"
+    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.2/ClipScout-3.1.2-Mac.pkg",
+    "sha256": "50a5ef3b54f715f4913940195513616a36a83f2ce052260e378612570aba962b"
   },
   "windows": {
-    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.1/ClipScout-3.1.1-Windows.exe",
-    "sha256": "48923bfa17c86b67dfc167a23844241735b747c3f11e7969430a0d421e5d7dba"
+    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.2/ClipScout-3.1.2-Windows.exe",
+    "sha256": "c841b49fcf6410868dd56c36ed2494aa655d78a57cceeb16a8156c4bdf0dd153"
   }
 }
