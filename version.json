@@ -1,16 +1,20 @@
 {
-  "version": "3.1.4",
-  "released": "2026-12-03",
+  "version": "3.2.0",
+  "released": "2026-12-23",
   "notes": [
-    "Fixed: on Windows, updating no longer stops with 'DeleteFile failed; code 5 / Access is denied' while DaVinci Resolve or an indexing job is still running."
+    "New: Raw Cut builds your first edit: synced cameras and recorders, one cut or a Timeline for each part of the day",
+    "New: camera noise reduction, with a Denoise node you can switch off and on (DaVinci Resolve Studio)",
+    "New: exposure and white balance fixer, saved as a new grade version so your own grade is kept",
+    "New: ceremony, speeches, first dance and bonfire stay full length, and you can rename parts and folders",
+    "Changed: Smart Cut is now Audio and Stability is now Index. Re-take Finder and Pauses & Filler Words were removed"
   ],
   "page": "https://payhip.com/b/EpcLO",
   "mac": {
-    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.4/ClipScout-3.1.4-Mac.pkg",
-    "sha256": "e4352a2c18732edf1b7524af286804ee22d940be4ecb847c3590285e96d285c7"
+    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.2.0/ClipScout-3.2.0-Mac.pkg",
+    "sha256": "b9478fbdc2e06f5adb5cc1d1b07e19ea7b2e443a2d407fa7cdefbcbbeaf69e3c"
   },
   "windows": {
-    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.1.4/ClipScout-3.1.4-Windows.exe",
-    "sha256": "04e405eae386a2a265372d57634f546168de225a406d15786b9c8dc676da4b3d"
+    "url": "https://github.com/Clip-Scout/clip-scout-davinci-resolve/releases/download/v3.2.0/ClipScout-3.2.0-Windows.exe",
+    "sha256": "71e0c81ee719273c131bb2a5d1da19bc7bbac9a39c6989665ddea03f91face74"
   }
 }
