@@ -1,5 +1,19 @@
 # Changelog
 
+## 3.2.0 · 23 December 2026
+
+**New**
+- Raw Cut builds your first edit: cameras synced and stacked, sound recorders on their own tracks, a cut of the length you choose or one Timeline for each part of the day.
+- Ceremony, dinner and speeches, first dance and bonfire stay full length. Parts and folders can be renamed.
+- Camera noise reduction: each clip is measured and gets a Denoise node you can switch off and on (DaVinci Resolve Studio).
+- Exposure and white balance fixer, saved as a new grade version so your own grade is kept.
+- Camera A / B clip colours, audio levelling and voice isolation while Raw Cut builds.
+
+**Changed**
+- Smart Cut is now Audio, and Stability is now Index.
+- Duplicate Finder, clip colours by bin and waveform sync moved to Raw Cut.
+- Re-take Finder and Pauses & Filler Words were removed.
+
 ## 1.2.0 · 27 November 2026
 
 **New: Colorgrade, Your PowerGrades**

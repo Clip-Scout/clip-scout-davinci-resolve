@@ -26,7 +26,7 @@
 
 <p align="center"><img src="docs/images/01-cover.jpg" alt="Clip Scout" width="900"></p>
 
-Clip Scout watches and listens to every clip once, so you never scrub through hours of footage again. Search by what's in the picture or what people said, cut pauses and retakes, sync cameras to your audio recorder, clean up shaky shots, grade Log footage and make beat-synced reels, all next to DaVinci Resolve and all on your own computer.
+Clip Scout watches and listens to every clip once, so you never scrub through hours of footage again. Search by what's in the picture or what people said, build a synced first cut of your whole day, sync cameras to your audio recorder, clean up shaky shots, grade Log footage and make beat-synced reels, all next to DaVinci Resolve and all on your own computer.
 
 > This repository holds the **installers, release notes and install guides**. Clip Scout is commercial software; its source code is not public.
 
@@ -48,14 +48,14 @@ Type what you see (*"drone over the river"*, *"people dancing"*) or a line someo
 
 <img src="docs/images/02-search.jpg" alt="Search by picture and speech" width="900">
 
-### Smart Cut <sup>new in 1.1</sup>
-- **Pauses and filler words:** every pause on your timeline is shown on the waveform. Mark them in Resolve or remove them all into a tightened copy.
-- **Sync cameras to your recorder:** Zoom, Tascam, DJI Mic or lavalier, matched by their sound, so camera clocks don't matter. Only confident matches are placed.
-- **Retake finder:** takes of the same shot are grouped, the best one suggested, and one click builds the timeline from your picks.
+### Raw Cut <sup>new in 3.2</sup>
+- **Your first edit, built for you:** cameras synced and stacked, sound recorders on their own tracks, in a cut of the length you choose or one Timeline for each part of the day.
+- **Long moments stay long:** ceremony, dinner and speeches, first dance and bonfire are kept full length.
+- **Sync cameras to your recorder:** Zoom, Tascam, DJI Mic or lavalier, matched by their sound.
+- **Ready to watch:** audio levelled, voices isolated if you want it.
 
-<img src="docs/images/03-smart-cut-pauses.jpg" alt="Smart Cut: pauses and filler words" width="900">
-<img src="docs/images/04-smart-cut-sync.jpg" alt="Smart Cut: sync cameras to audio" width="900">
-<img src="docs/images/05-smart-cut-retakes.jpg" alt="Smart Cut: retake finder" width="900">
+<img src="docs/images/10-raw-cut.jpg" alt="Raw Cut" width="900">
+<img src="docs/images/04-smart-cut-sync.jpg" alt="Sync cameras to audio" width="900">
 
 ### Shaky footage, found for you
 See exactly which seconds of each clip are shaky, preview them, then mark them or build a steady timeline in one click. Nothing is ever deleted from your drive.
@@ -68,7 +68,7 @@ Tag your best moments and pick a song: Clip Scout cuts them on the beat into a 9
 <img src="docs/images/07-gem-reel.jpg" alt="Gem Reel" width="900">
 
 ### Log to Rec.709 in one click
-Clip Scout reads which camera shot each clip (Sony, Canon, Panasonic, Blackmagic, DJI, Apple Log) and puts the right conversion LUT on every one, or your own favourite LUTs.
+Clip Scout reads which camera shot each clip (Sony, Canon, Panasonic, Blackmagic, DJI, Apple Log) and puts the right conversion LUT on every one, or your own favourite LUTs. It can also even out exposure and white balance, and add a **Denoise** node, measured for each clip, that you can switch off and on (DaVinci Resolve Studio).
 
 <img src="docs/images/08-colorgrade.jpg" alt="Colorgrade" width="900">
 
@@ -110,7 +110,7 @@ No. Everything runs on your computer. The only downloads are the AI models (once
 </details>
 
 <details><summary><b>Does it work with the free DaVinci Resolve?</b></summary>
-Scanning, search, Smart Cut analysis, shaky detection and reels run in Clip Scout itself. Sending results into Resolve (markers, timelines, LUTs, the docked panel) needs DaVinci Resolve Studio.
+Scanning, search, audio analysis, shaky detection and reels run in Clip Scout itself. Sending results into Resolve (markers, timelines, LUTs, the docked panel) needs DaVinci Resolve Studio.
 </details>
 
 <details><summary><b>What's locked in the trial?</b></summary>
