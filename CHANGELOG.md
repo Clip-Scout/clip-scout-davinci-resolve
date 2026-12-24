@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.3.0 · 24 December 2026
+
+**New**
+- When indexing finishes, Clip Scout offers to sort the footage into Resolve bins: wedding day parts, rings, drone, interviews and audio, with keywords for your own Smart Bins and Camera A / B clip colours (DaVinci Resolve Studio).
+- Bins by date and time: everything filmed from one time to another goes into a bin with your name and colour.
+- Camera clocks: type when a camera's first clip was really filmed and its whole folder moves. Your files are not changed.
+- A "Clip Scout Bins" script in Resolve under Workspace > Scripts > Utility, which never silently overwrites your own edits.
+
+Day parts are picked by AI, so check them. These tools need the full version.
+
 ## 3.2.0 · 23 December 2026
 
 **New**

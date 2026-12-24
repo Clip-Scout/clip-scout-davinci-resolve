@@ -57,6 +57,15 @@ Type what you see (*"drone over the river"*, *"people dancing"*) or a line someo
 <img src="docs/images/10-raw-cut.jpg" alt="Raw Cut" width="900">
 <img src="docs/images/04-smart-cut-sync.jpg" alt="Sync cameras to audio" width="900">
 
+### Sorted into Resolve bins <sup>new in 3.3</sup>
+- **After indexing:** bins for the parts of a wedding day, rings, drone, interviews and audio, with keywords and clip colours.
+- **By date and time:** for example *Getting ready, 09:00 to 12:00*, with your own name and colour.
+- **Wrong camera date or time?** Type the real one once and the whole folder moves. Your files are never changed.
+
+Needs DaVinci Resolve Studio.
+
+<img src="docs/images/11-resolve-bins.jpg" alt="Camera clocks and bins by date and time" width="900">
+
 ### Shaky footage, found for you
 See exactly which seconds of each clip are shaky, preview them, then mark them or build a steady timeline in one click. Nothing is ever deleted from your drive.
 
